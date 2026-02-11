@@ -1,0 +1,42 @@
+# Python bytecode files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Ignore virtual environment directories
+venv/
+env/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore environment variable files
+.env
+
+# Ignore MLflow tracking files
+mlruns/
+
+# Ignore data files
+data/raw/*
+data/processed/*
+
+# Ignore model files
+*.pkl
+*.joblib
+*.model
+
+# Ignore log files
+logs/
+*.log
+
+# Ignore Docker files
+.dockerignore
+
+# OS generated files
+.DS_Store
+Thumbs.db
